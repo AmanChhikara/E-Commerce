@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiniStore - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">🛍️ MiniStore</div>
+    <nav id="nav-menu" class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="theme-btn">🌙</button>
+      <button id="cart-btn">🛒 <span id="cart-count">0</span></button>
+      <button id="menu-toggle" class="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <!-- Search -->
+  <main>
+    <input type="text" id="search" placeholder="Search products..." />
+    <div id="product-list" class="product-list"></div>
+  </main>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="cart-modal hidden">
+    <div class="cart-content">
+      <h2>Your Cart</h2>
+      <ul id="cart-items"></ul>
+      <h3>Total: ₹<span id="cart-total">0</span></h3>
+      <a href="checkout.html"><button>Checkout</button></a>
+      <button id="close-cart">Close</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 MiniStore. Crafted with ❤️ by Aman Chhikara.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
